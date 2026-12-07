@@ -61,7 +61,7 @@ require (
 	github.com/v2fly/hysteria/core/v2 v2.0.0-20260220231229-39018a43855e // indirect
 	github.com/v2fly/ss-bloomring v0.0.0-20210312155135-28617310f63e // indirect
 	github.com/v2fly/struc v0.0.0-20241227015403-8e8fa1badfd6 // indirect
-	github.com/v2fly/v2ray-core/v5 v5.57.0 // indirect
+	github.com/v2fly/v2ray-core/v5 v5.57.2 // indirect
 	github.com/vincent-petithory/dataurl v1.0.0 // indirect
 	github.com/wlynxg/anet v0.0.5 // indirect
 	github.com/xiaokangwang/VLite v0.0.0-20231225174116-75fa4b06e9f2 // indirect
