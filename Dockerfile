@@ -16,7 +16,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
 
 # nginx and acme.sh come from Alpine's packages: they are updated with the base
 # image and picked up by the weekly scheduled rebuild.
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 ENV VMESS_ID= \
     VMESS_ALTERID=0 \
